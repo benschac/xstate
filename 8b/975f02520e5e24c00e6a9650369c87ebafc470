@@ -1,0 +1,48 @@
+packages/xstate-effect/src/errors.ts
+  s_cb2fbf40cdac29::t_978e1669572a15 1-2
+packages/xstate-effect/src/types.ts
+  s_cb2fbf40cdac29::t_8f0dcdde287b84 1-2
+packages/xstate-effect/src/internal.ts
+  s_cb2fbf40cdac29::t_8fded831396c2d 1-5
+packages/xstate-effect/src/sendAndAwait.ts
+  s_cb2fbf40cdac29::t_9617e35fc7aa50 1
+packages/xstate-effect/src/actorScope.ts
+  s_cb2fbf40cdac29::t_67250a570af0ae 1-3
+packages/xstate-effect/src/schema.ts
+  s_cb2fbf40cdac29::t_6c9f586b165cf3 1
+packages/xstate-effect/src/createEffectActor.ts
+  s_cb2fbf40cdac29::t_31dfa58de534b3 1-8
+packages/xstate-effect/src/setupEffect.ts
+  s_cb2fbf40cdac29::t_de47edfd4dbe6f 1
+packages/xstate-effect/src/atom.ts
+  s_cb2fbf40cdac29::t_70559118e9a06f 1-2
+packages/xstate-effect/src/actor.ts
+  s_cb2fbf40cdac29::t_e43f9f73cacb0e 1-5
+packages/xstate-effect/src/effectActor.ts
+  s_cb2fbf40cdac29::t_1dd077cd212faa 1-3
+packages/xstate-effect/src/effectLogic.ts
+  s_cb2fbf40cdac29::t_0fefcccaf8aabe 1-4
+packages/xstate-effect/src/persistence.ts
+  s_cb2fbf40cdac29::t_9099d04ca65a21 1-3
+.oxlintrc.json
+  s_cb2fbf40cdac29::t_d3d7cb1f7576bb 161-177
+  s_cb2fbf40cdac29::t_12049cc042fae1 160
+.changeset/effect-subpath-imports.md
+  s_cb2fbf40cdac29::t_8a34bdc5054a18 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8b975f02520e5e24c00e6a9650369c87ebafc470",
+  "prompts": {},
+  "sessions": {
+    "s_cb2fbf40cdac29": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "352c451b-cd1f-4e11-8b2a-26c1060f4179",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "benjamin <benschac@gmail.com>"
+    }
+  }
+}
